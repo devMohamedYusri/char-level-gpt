@@ -1,0 +1,10 @@
+n_emb=384
+drop_out=0.2
+n_layer=6
+max_iter=10000
+eval_interval=500
+lr=3e-4
+batch_size=64
+block_size=256
+n_head=6
+eval_iters = 200 
